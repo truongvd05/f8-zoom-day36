@@ -1,0 +1,26 @@
+.item {
+    display: inline-block;
+    font-size: 25px;
+    transform-origin: 0% 70%;
+    transform-style: preserve-3d;
+    color: cyan;
+    animation: animate 2.6s infinite linear;
+    animation-delay: var(--delay);
+}
+@keyframes animate {
+    35% {
+        transform: rotateZ(360deg);
+    }
+    100% {
+        transform: rotateZ(360deg);
+    }
+}
+.item:nth-child(even) {
+    color: pink;
+}
+
+.container {
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}

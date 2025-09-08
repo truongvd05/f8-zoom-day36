@@ -1,0 +1,15 @@
+.sidebar {
+    width: 200px;
+    margin-left: auto;
+    background-color: #cdf3f3;
+}
+
+.list > li > a{
+    display: block;
+    padding: 5px;
+    color: black;
+}
+
+.list > li > a:hover {
+    background-color: aliceblue;
+}

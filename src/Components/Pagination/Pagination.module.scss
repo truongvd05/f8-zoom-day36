@@ -1,0 +1,29 @@
+.list {
+    display: flex;
+    height: 100%;
+    gap: 10px;
+    margin: 0px auto;
+    width: 400px;
+}
+.list > li > button {
+    display: flex;
+    padding: 10px 20px;
+    height: 100%;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    height: 100%;
+}
+.active {
+    background-color: rgba(180, 239, 238, 0.2);
+}
+
+.disable {
+    pointer-events: none;
+    opacity: 0.5;
+}

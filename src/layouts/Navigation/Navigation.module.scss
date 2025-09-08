@@ -1,0 +1,31 @@
+
+
+.item > a {
+    color: white;
+}
+.item > a:hover {
+    color: rgb(248, 183, 98);
+    background-color: rgba(180, 239, 238, 0.2);
+
+}.list {
+    display: flex;
+    height: 100%;
+}
+
+.list > li > a {
+    display: flex;
+    padding: 10px 20px;
+    height: 100%;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    height: 100%;
+}
+.active {
+    background-color: rgba(180, 239, 238, 0.2);
+}
