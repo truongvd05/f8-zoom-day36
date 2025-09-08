@@ -3,13 +3,14 @@ import { NavLink, useSearchParams } from "react-router";
 
 import style from './Posts.module.scss'
 import Pagination from "../../Components/Pagination";
+import Loading from "../../Components/Loading";
 
 function Posts() {
     const [params, setParams] = useSearchParams();
     const [page, setPage] = useState(() => {
         return +params.get("page") || 1
     })
-    const [posts, setPosts] = useState([])
+    const [posts, setPosts] = useState(null)
     useEffect(() => {
         fetch(`https://jsonplaceholder.typicode.com/posts?_limit=20&_page=${page}`)
         .then((res) => res.json())
@@ -42,7 +43,7 @@ function Posts() {
                 />
             </div>
         </div>) :
-        (<p>loaing...</p>)}
+        (<Loading/>)}
         </>
         )
 }
